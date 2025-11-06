@@ -28,9 +28,24 @@ a {
   background-color: #3fb573;
   font-size: 1em;
   text-align: center;
-  padding: 10px 15px;
+  padding: 10px 20px;
   border: 0;
   margin: 10px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: #2d8f5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(63, 181, 115, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(63, 181, 115, 0.3);
 }
 
 header {

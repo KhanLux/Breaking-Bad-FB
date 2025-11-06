@@ -11,7 +11,7 @@ const Home = () => {
 
   const filter = (data) => {
     const filtered = data.filter((character) =>
-      character.name.includes(search)
+      character.name.toLowerCase().includes(search.toLowerCase())
     );
 
     return filtered;
