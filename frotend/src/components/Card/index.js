@@ -7,7 +7,7 @@ const Card = ({ character }) => {
 
   return (
     <div className="card">
-      <Link to={`/detail/${name.replace(" ", "+")}`}>
+      <Link to={`/detail/${name.replace(/\s+/g, "+")}`}>
         <div className="card-inner">
           <div className="card-front">
             <img src={img} alt="" />

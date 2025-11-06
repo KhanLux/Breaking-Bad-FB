@@ -1,16 +1,47 @@
 .mb-5.form-control[type="text"] {
   display: block;
-  padding: 10px;
-  font-size: 20px;
-  border: 0;
-  border-radius: 5px;
+  padding: 12px 20px;
+  font-size: 18px;
+  border: 2px solid transparent;
+  border-radius: 8px;
   width: 60%;
-  margin: auto;
+  margin: 20px auto;
   outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.mb-5.form-control[type="text"]:focus {
+  border-color: #3fb573;
+  box-shadow: 0 4px 8px rgba(63, 181, 115, 0.3);
+  transform: translateY(-2px);
+}
+
+.mb-5.form-control[type="text"]::placeholder {
+  color: #999;
+  font-style: italic;
 }
 
 .center {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .mb-5.form-control[type="text"] {
+    width: 80%;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .mb-5.form-control[type="text"] {
+    width: 90%;
+    font-size: 14px;
+    padding: 10px 15px;
+  }
 }
